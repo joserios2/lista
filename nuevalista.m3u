@@ -1,7 +1,7 @@
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwB9bdYWra8uujtvONHmwlkbmqiGPuHC4dyFuTLtRP2w&s=10" group-title="IPTVappArgentina",A24
-https://g1.vxral-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/a24-100056.m3u8
+http://181.209.91.106:2222/Live/37e7049953fc633d988909c9a24e0a65/a24_720.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaKPBExyZFEjTbVM6ycMEoglKabjfpN7D3PxLisC1V5Q&s=10",C5N
-http://45.134.141.161:2200/ARG/C5N/index.m3u8
+http://181.209.91.106:2222/Live/37e7049953fc633d988909c9a24e0a65/c5n_720.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCXhwSjUV8HkXJhbvlzTjLTTqmZYHla-UA7CtxJ2OTiQ&s=10" group-title="RAW",Canal 26
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 #EXTINF:-1 group-title="RADIOS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCdCerTQ213AOQV5ALS1JG2a1WvlgxVjSb00G_s3jTYA&s=10",Cronica TV HD
@@ -27,7 +27,7 @@ https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/chunklist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxuN1S-SytRCe7mgEeXlzPf54oJ7tNaWgshEvRSyZkDQ&s=10" group-title="SerenoTV",Multivision 9 - 35.1TV - Salta  TV
 https://videostream.shockmedia.com.ar:19360/multivisionfederal/multivisionfederal.m3u8
 #EXTINF:-1 group-title="http://181.115.239.66:8000/playlist.m3u" tvg-logo="https://yt3.googleusercontent.com/3B05WqW7DRkr0OVmIvS9KfMSN9yGZAM5L0N6_iIBNOoCnbv8Vk9MNcesPM1t9CVotFjtAwLycA=s900-c-k-c0x00ffffff-no-rj",Canal Rural
-http://181.115.239.66:8000/play/a035/index.m3u8
+http://181.209.91.106:2222/Live/37e7049953fc633d988909c9a24e0a65/rural_720.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Nuevo_logo_de_la_Televisi%C3%B3n_P%C3%BAblica_%28en_color_y_sin_fondo%29.png/250px-Nuevo_logo_de_la_Televisi%C3%B3n_P%C3%BAblica_%28en_color_y_sin_fondo%29.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="http://181.115.239.66:8000/playlist.m3u",Canal 7
 http://181.115.239.66:8000/play/a02o/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdCUMTfuGHX54VegTxUROy7PVEkFmfeRQkoxQDB8i-tQ&s=10",America TV
@@ -37,15 +37,17 @@ https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__36.1LS86AMERIC
 #EXTINF:-1 group-title="http://181.115.239.66:8000/playlist.m3u8" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQedZzmtuh-Nc-Pld2Edq3zaNSiIijZe_I2Fz_lmA7IA&s",El Nueve
 http://181.115.239.66:8000/play/a00k?hls
 #EXTINF:-1 group-title="RAW" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cc/Telefe_%28nuevo_logo%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",Telefe HD
-http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
+http://181.209.91.106:2222/Live/37e7049953fc633d988909c9a24e0a65/telefe_720.m3u8
 #EXTINF:-1 group-title="LISTA RAW" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ed/Telefe_Internacional_%282018%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",Telefe Internacional
 http://190.108.83.69:8000/play/a08l/index.m3u8
 #EXTINF:-1 group-title="RAW" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8d/Isotipo_eltrece_2016.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",El Trece (1080p)
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8d/Isotipo_eltrece_2016.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",El Trece HD
-http://45.188.229.33:8000/play/a1dk/index.m3u8?hls
+http://181.209.91.106:2222/Live/37e7049953fc633d988909c9a24e0a65/eltrece_720.m3u8
 #EXTINF:-1 group-title="RAW" tvg-logo="https://cdn.mitvstatic.com/channels/cl_el-trece-internacional_m.png",El Trece Internacional
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/23.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3--OiGaIX47GUDDaIfF8Jujeg4eZeYu3idGGxeZL2ig&s=10",El Doce
+http://181.209.91.106:2222/Live/37e7049953fc633d988909c9a24e0a65/eldoce_720.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4MKLzmMuA0IeEq_oZiGhTJANrVJOSeD-l7zPWx_NdyA&s",Volver
 http://138.59.227.20:8000/play/a066?ll
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7EGqv6_i9cnhYwV4wtF1q9ZAaOILtrCZ2eYzUiskjfQ&s=10",Ciudad Magazine
@@ -203,7 +205,7 @@ https://video03.logicahost.com.br/retroclub02/retroclub02/playlist.m3u8
 #EXTINF:-1 group-title="LENGUAGES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSulzFaP8fJPlNwpnGOvKfI6rUr-1lHokPNJeAKy7hl8w&s=10",Wox TV
 https://tuvideoonline.com.ar:3332/live/xlevelmedialive.m3u8
 #EXTINF:-1 group-title="RAW" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTTwBepm398zY-x8_pcqlVUKX3q6Jra6EfspLzsGh6igDAL6S0FC1GuOM&s=10",Argentinísima Satelital
-https://stream1.sersat.com/hls/argentinisima.m3u8
+http://181.209.91.106:2222/Live/37e7049953fc633d988909c9a24e0a65/argentinisima_720.m3u8
 #EXTINF:-1 group-title="LENGUAGES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbU-OOoIS4s4IWpcN_vW8ElEu1zja6WhYDVPbBvgAVvA&s=10",Folcloreando TV
 https://stmvideo6.livecastv.com/radioactivasanjuan/radioactivasanjuan/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQiO75_zhTgFKDIHwh-vNSpNLqiPEah8tDkEBjliy2dg&s=10" group-title="serenotv.",TierraMia TV
@@ -453,21 +455,21 @@ http://45.186.106.207:8000/play/a06v/index.m3u8
 #EXTINF:-1 group-title="http://45.186.106.207:8000/playlist.m3u8" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBlOfUugG-fsejMqC6YhUQGxAjl-yQxlkNb_KaZTYn5w&s=10",Golden Premiere 2
 http://45.186.106.207:8000/play/a06w/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfu67lKmgL0TFDYNLdh4uzfseyd7EIWKpdgbQOqNi06g&s=10",HBO HD
-http://38.190.100.202:8000/play/a0bc/index.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/32.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHJnCsmgP4wPcLde3ajKYCZYG4Mj1JOK0HS6lKl0EEAQ&s",HBO2 HD
-http://38.190.100.202:8000/play/a04d/index.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/30.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOFqN5WEUuKZWJVgKdsTJ1RcXVFTPK1MoC9XdpsEgGRuJ5jxcmlVVi-Ftr&s=10",HBO Family HD
 http://38.190.100.202:8000/play/a0ba/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNCr6Kl4698ug9JihDoSHpBcwccKNyXPdjkbJOYsj1FA&s=10",HBO Mundi
-http://38.190.100.202:8000/play/a07q/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNCr6Kl4698ug9JihDoSHpBcwccKNyXPdjkbJOYsj1FA&s=10",HBO Mundi HD
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/33.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3t0Fldb_wM1izfngPAdd5Lp68lGNGWkJJnBMIyeoxdw&s=10",HBO Plus HD
 http://38.190.100.202:8000/play/a04e/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwYZ7Bvt1BEUprbX9x6I3PYFRrdks3MUzuJ0xqJreFWg&s=10",HBO POP HD
 http://38.190.100.202:8000/play/a017/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxtcDvV1ZA401Fz8pxZdUThsM_4pbvLXnbvsx5dR_Knw&s=10",HBO Signature
-http://38.190.100.202:8000/play/a06r/index.m3u8
-#EXTINF:-1 group-title="http://181.119.215.61:8000/playlist.m3u?hls" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOBcdit0GoV8Tss9t_3joJqaCWPQ4yW5iLunMPoTYNVcrBwNGPDYdj6Scv&s=10",HBO XTREME HD
-http://181.119.215.61:8000/play/a0l6/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxtcDvV1ZA401Fz8pxZdUThsM_4pbvLXnbvsx5dR_Knw&s=10",HBO Signature HD
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/34.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOBcdit0GoV8Tss9t_3joJqaCWPQ4yW5iLunMPoTYNVcrBwNGPDYdj6Scv&s=10",HBO XTREME HD
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/35.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOBcdit0GoV8Tss9t_3joJqaCWPQ4yW5iLunMPoTYNVcrBwNGPDYdj6Scv&s=10",HBO XTREME HD
 http://38.190.100.202:8000/play/a01d/index.m3u8
 #EXTINF:-1 group-title="ARG" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8BBHhGW_R3PPgzQwTIXTsewm6aNqhbysSv_RFw0tUuw&s",Lifetime
