@@ -451,9 +451,9 @@ http://45.186.106.207:8000/play/a06v/index.m3u8
 #EXTINF:-1 group-title="http://45.186.106.207:8000/playlist.m3u8" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBlOfUugG-fsejMqC6YhUQGxAjl-yQxlkNb_KaZTYn5w&s=10",Golden Premiere 2
 http://45.186.106.207:8000/play/a06w/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfu67lKmgL0TFDYNLdh4uzfseyd7EIWKpdgbQOqNi06g&s=10",HBO HD
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/32.m3u8
+http://38.190.100.202:8000/play/a0bc/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHJnCsmgP4wPcLde3ajKYCZYG4Mj1JOK0HS6lKl0EEAQ&s",HBO2 HD
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/30.m3u8
+http://38.190.100.202:8000/play/a04d/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOFqN5WEUuKZWJVgKdsTJ1RcXVFTPK1MoC9XdpsEgGRuJ5jxcmlVVi-Ftr&s=10",HBO Family HD
 http://38.190.100.202:8000/play/a0ba/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNCr6Kl4698ug9JihDoSHpBcwccKNyXPdjkbJOYsj1FA&s=10",HBO Mundi HD
@@ -465,9 +465,9 @@ http://38.190.100.202:8000/play/a017/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxtcDvV1ZA401Fz8pxZdUThsM_4pbvLXnbvsx5dR_Knw&s=10",HBO Signature HD
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/34.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOBcdit0GoV8Tss9t_3joJqaCWPQ4yW5iLunMPoTYNVcrBwNGPDYdj6Scv&s=10",HBO XTREME HD
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/35.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOBcdit0GoV8Tss9t_3joJqaCWPQ4yW5iLunMPoTYNVcrBwNGPDYdj6Scv&s=10",HBO XTREME HD
 http://38.190.100.202:8000/play/a01d/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOBcdit0GoV8Tss9t_3joJqaCWPQ4yW5iLunMPoTYNVcrBwNGPDYdj6Scv&s=10",HBO XTREME HD
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/35.m3u8
 #EXTINF:-1 group-title="ARG" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8BBHhGW_R3PPgzQwTIXTsewm6aNqhbysSv_RFw0tUuw&s",Lifetime
 http://45.134.141.161:2200/ARG/LIFETIME_HD/index.m3u8
 #EXTINF:-1 group-title="LENGUAGES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoEWC8z1z_lOFV5Bdp9LBKJWTXxJ46gpl8UqNIBszPYg&s=10",Mega Cine TV (1080p)
@@ -486,6 +486,8 @@ http://38.190.100.202:8000/play/a022/index.m3u8
 http://45.5.118.152:8000/play/a02m/index.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/irlhzgSdjKVxOsiCvar_vZwPufzNIs4V-Y14UoqKmWmL7Zwstm0AR7DUmWGwUm89BcJlfUFq6w=w544-c-h544-k-c0x00ffffff-no-l90-rj",Space HD
 http://38.190.100.202:8000/play/a026/index.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/irlhzgSdjKVxOsiCvar_vZwPufzNIs4V-Y14UoqKmWmL7Zwstm0AR7DUmWGwUm89BcJlfUFq6w=w544-c-h544-k-c0x00ffffff-no-l90-rj",Space SD
+http://181.79.87.130:8000/play/a07u/index.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.mitvstatic.com/channels/ar_fox_m.png" group-title="CH",Star Channel HD
 http://181.79.87.130:8000/play/a0b5/index.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/QddGcof0oTnuO6xYOQ1NET4CHNCwW0NVId72hu8P3F_YvBgUrzNxHxNHAVCG-ZBQPu1kMHaGeuM=s900-c-k-c0x00ffffff-no-rj",Studio Universal HD
