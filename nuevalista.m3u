@@ -78,10 +78,10 @@ http://181.209.37.74:8001/play/a098/index.m3u8?token=miguel2026
 http://181.209.37.74:8001/play/a09a/index.m3u8?token=miguel2026
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgu7oFfuKyqpFSOOcW2cLc53lQ4UQYQ97URye23qF-sw&s=10",ESPN 4 | ARG
 http://38.191.84.146:8000/play/a063/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/db/ESPN_Premium_logo.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",ESPN Premium HD | ARG
-http://45.188.229.33:8000/play/a1di/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdc0JzYn3IyERyTif4dkcFyQcvGdBcM5MwDf1aZlcmQvTa-qSO" group-title="http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8",ESPN Premium HD | ARG
-http://181.209.37.74:8001/play/a086/index.m3u8?token=miguel2026
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/db/ESPN_Premium_logo.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="http://45.188.229.33:8000/play/a1di/index.m3u8",ESPN Premium HD | ARG
+https://m3ukodi.com/users/bygeremixd/tarjeta_bienestar/play.php?id=espnpremium-hd
+#EXTINF:-1 tvg-logo="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdc0JzYn3IyERyTif4dkcFyQcvGdBcM5MwDf1aZlcmQvTa-qSO" group-title="http://181.209.37.74:8001/play/a086/index.m3u8?token=miguel2026",ESPN Premium HD | ARG
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/856564125455065089/MAJ4Buek_400x400.jpg",ESPN HD
 http://38.191.84.146:8000/play/a08n/index.m3u8
 #EXTINF:-1 group-title="CH" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZOZnAWNAL1L-TUMhZ2bM4lF_fx7pIrSXkJyoIWJZFGA&s=10",ESPN 2 HD
@@ -112,8 +112,8 @@ http://190.61.101.11:7050/play/a08u?ll
 http://45.188.229.33:8000/play/a1k1?ll
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz6CLXuCuDwpMdP-fVVjAdb83QhMZJbRKFv8dSkE6cPw&s=10" group-title="OPC",TNT Sports Premium HD
 http://190.108.83.69:8000/play/a03i?ll
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMt_Bv81vx5ya7DrEQIXLPiLFkhmyqjPW9OBvXduvHvw&s",TNT Sports Premium HD | ARG
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMt_Bv81vx5ya7DrEQIXLPiLFkhmyqjPW9OBvXduvHvw&s" group-title="http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8",TNT Sports Premium HD | ARG
+https://m3ukodi.com/users/bygeremixd/tarjeta_bienestar/play.php?id=tntsports-hd
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/VkAgCIDmeBeTHRQhvzF4Pfqu-JbLy2WWvcwBB_qVwhKp-I30toccvyxlGJlbFpcJscwCQ1HwAg=s900-c-k-c0x00ffffff-no-rj",TyC Sports AR HD
 http://181.115.239.66:8000/play/a011/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_FQVW411aP95zkWHuJfIm4hniDnarZm1jAtzKa0rlJg&s",TyC Sports Fan CABA TV Cable
@@ -389,7 +389,7 @@ http://38.190.100.202:8000/play/a02o/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkHKJVrKm8SEqKbnqXaU-EJHtAOFtQ5onu6NbnxI5Q-Q&s=10" group-title="CH",A&E HD
 http://38.190.100.202:8000/play/a00q/index.m3u8
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/PIFNu8-BOM0gEIZxpGXQBQ-_xS1HiQItHCSd9DuoEACRV2paI3Xwq9DG6dTILCUqKrkZRMmENfgLr4d3zSGa",AMC HD
-http://38.226.49.253:8000/play/a066/index.m3u8
+http://38.191.84.146:8000/play/a064/index.m3u8
 #EXTINF:-1 tvg-logo="https://rbr.com/wp-content/uploads/amc-logo.jpg",AMC - CTV - CABA TV Cable
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CAMC_______
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZUY_WLmPjBI09-F2rpV7HGaQIQ_vxAjWdEAcQyc1OLOhswJWIL7cv01Y&s=10",AMC SERIES
@@ -399,7 +399,7 @@ http://181.79.87.130:8000/play/a0az/index.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_k3wuPA0vX5hb5ryXw9j1cJETlTfao8dD12DqRHvbIqwO8=s900-c-k-c0x00ffffff-no-rj",A3 Cine
 http://45.5.118.152:8000/play/a0bh/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0SZqvf4kzEQQFpUZgAb9Fw5X10bRjmSvKvdTN_sTwOOkh4NJHGkdFN1cE&s=10",A3 Series HD
-http://38.226.49.253:8000/play/a0ck/index.m3u8
+http://38.191.84.146:8000/play/a06m/index.m3u8
 #EXTINF:-1 group-title="LENGUAGES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBWtjzFfwqNw4QbKBjlOrFvKBbU6jaT8QKPnYqwURjVA&s=10",BBC Drama (1080p)
 https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kAm_9Xv8LMJ6ov8u0t-CXcTGdekH0vVsMWmCrq0JaWokc=s900-c-k-c0x00ffffff-no-rj",Cine AR
