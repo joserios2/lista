@@ -98,17 +98,17 @@ http://38.191.84.146:8000/play/a063/index.m3u8
 https://m3ukodi.com/users/bygeremixd/tarjeta_bienestar/play.php?id=espnpremium-hd
 #EXTINF:-1 tvg-logo="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdc0JzYn3IyERyTif4dkcFyQcvGdBcM5MwDf1aZlcmQvTa-qSO" group-title="http://181.209.37.74:8001/play/a086/index.m3u8?token=miguel2026               http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8",ESPN Premium HD | ARG
 http://190.7.19.206:8098/play/a0nx/index.m3u8
-#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/VRbBwrn1T7X5a-FG8-mqOZkbTjF_-o3ZggkmiapKaiihtox2Ck7zMYg2zL7M_WJH5U9Qab-m=s900-c-k-c0x00ffffff-no-rj",Fox Sports | ARG
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/VRbBwrn1T7X5a-FG8-mqOZkbTjF_-o3ZggkmiapKaiihtox2Ck7zMYg2zL7M_WJH5U9Qab-m=s900-c-k-c0x00ffffff-no-rj",Fox Sports
 http://190.7.19.206:8098/play/a0nw/index.m3u8
-#EXTINF:-1 group-title="https://raw.githubusercontent.com/martinez-x25/suprem3u-argentina/refs/heads/main/lista.m3u" tvg-logo="https://cdn.mitvstatic.com/channels/ar_fox-sports-2_m.png",Fox Sports 2 | ARG
+#EXTINF:-1 group-title="https://raw.githubusercontent.com/martinez-x25/suprem3u-argentina/refs/heads/main/lista.m3u" tvg-logo="https://cdn.mitvstatic.com/channels/ar_fox-sports-2_m.png",Fox Sports 2
 http://45.188.229.33:8000/play/a1ae/index.m3u8?hls
-#EXTINF:-1 group-title="http://181.115.239.66:8000/pllaylis.m3u8" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ6H-93VvSMvOaBoFvtbH090mH1CVv13C09lh6p_ZuRQ&s=10",Fox Sports 3 | ARG
+#EXTINF:-1 group-title="http://181.115.239.66:8000/pllaylis.m3u8" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ6H-93VvSMvOaBoFvtbH090mH1CVv13C09lh6p_ZuRQ&s=10",Fox Sports 3
 http://181.115.239.66:8000/play/a012/index.m3u8
 #EXTINF:-1 tvg-logo="https://abc.doas.top/picons/tnt-sports-prem-ar.png",TNT Sports Premium | ARG
 http://190.7.19.206:8098/play/a0pu/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMt_Bv81vx5ya7DrEQIXLPiLFkhmyqjPW9OBvXduvHvw&s" group-title="http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8",TNT Sports Premium HD | ARG
 https://m3ukodi.com/users/bygeremixd/tarjeta_bienestar/play.php?id=tntsports-hd
-#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/VkAgCIDmeBeTHRQhvzF4Pfqu-JbLy2WWvcwBB_qVwhKp-I30toccvyxlGJlbFpcJscwCQ1HwAg=s900-c-k-c0x00ffffff-no-rj",TyC Sports HD | ARG
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/VkAgCIDmeBeTHRQhvzF4Pfqu-JbLy2WWvcwBB_qVwhKp-I30toccvyxlGJlbFpcJscwCQ1HwAg=s900-c-k-c0x00ffffff-no-rj",TyC Sports AR HD
 http://181.115.239.66:8000/play/a011/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_FQVW411aP95zkWHuJfIm4hniDnarZm1jAtzKa0rlJg&s",TyC Sports Fan CABA TV Cable
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CTYCSPORTS_
@@ -218,22 +218,16 @@ https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
 https://vdochile.com:3864/stream/play.m3u8
 #EXTINF:-1 group-title="RAW" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2ocqSrwMJN8x_ygByZuYtZz367hlBkRNtxsez1KwHww&s=10",Retroclub
 https://video03.logicahost.com.br/retroclub02/retroclub02/playlist.m3u8
+#EXTINF:-1 group-title="Languages" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgYeDo7nBt58znkhB60sL55l49O63Q5rRV70UyoY-ygg&s=10",13 Festival
+https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTTwBepm398zY-x8_pcqlVUKX3q6Jra6EfspLzsGh6igDAL6S0FC1GuOM&s=10",Argentinísima Satelital
 https://stream1.sersat.com/hls/argentinisima.m3u8
+#EXTINF:-1 group-title="OPC" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh2YXAri9mF9CKUIbOlptby4Gh1JILa_DKcsfZL7rtoQ&s=10",Chamame TV
+https://stmv1.voxtvhd.com.br/chamametv/chamametv/playlist.m3u8
 #EXTINF:-1 group-title="LENGUAGES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbU-OOoIS4s4IWpcN_vW8ElEu1zja6WhYDVPbBvgAVvA&s=10",Folcloreando TV
 https://stmvideo6.livecastv.com/radioactivasanjuan/radioactivasanjuan/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQiO75_zhTgFKDIHwh-vNSpNLqiPEah8tDkEBjliy2dg&s=10" group-title="serenotv.",TierraMia TV
 https://stream-gtlc.telecentro.net.ar/hls/tierramiahls/0/playlist.m3u8?uid=e300b67767b6617745c9b67c72f71d56
-#EXTINF:-1 group-title="OPC" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh2YXAri9mF9CKUIbOlptby4Gh1JILa_DKcsfZL7rtoQ&s=10",Chamame TV
-https://stmv1.voxtvhd.com.br/chamametv/chamametv/playlist.m3u8
-#EXTINF:-1 group-title="RAW" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxqmYxbkk-89gphLhimk23jn-F7qoq4s7_3uL-MySExQ&s=10",LA 100 AR
-https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a2/Vorterix.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_92.1_VORTERIX__",Vorterix - 92.1 TV - CABA
-https://g5.mc-hor.transport.edge-access.net/a08/ngrp:vorterix_video1-20057_all/vorterix_video1-20057_720p.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSup0nhgGqaPoyvTjQ6XCHHUwJJ_LdR4TQXi70CLziNog&s=10",Wox 88.3 TV
-https://radiosargentina.com.ar/php/artvDI.php?id=ARSTROSAR_88.3_WOX_______
-#EXTINF:-1 group-title="Languages" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgYeDo7nBt58znkhB60sL55l49O63Q5rRV70UyoY-ygg&s=10",13 Festival
-https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8
 #EXTINF:-1 group-title="RAW" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdB0X5IJhDUZiDQdBlv2nqu9krSQVaGhn5C_TF6mgaJA&s",5tv
 http://www.coninfo.net:1935/tvcinco/live1/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDgKl2GrSy5E8e2waoWEZYmkuBJcSTdBjeZnMryBJxyg&s=10" group-title="SerenoTV",Bayres TV - 41.1TV - G de Laferrere
@@ -548,3 +542,31 @@ http://38.190.100.202:8000/play/a039/index.m3u8
 https://cdnbarinas.tvzamora.com/usanetwork/index.m3u8
 #EXTINF:-1 group-title="OPC" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD-r1zz_R_5JxT9_K06RAymwed0H8uEcLIzn8HIvV_OQ&s=10",Warner Channel HD
 http://205.235.6.29:8000/play/a0ys/index.m3u8?hls
+#EXTINF:-1 group-title="RAW" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxqmYxbkk-89gphLhimk23jn-F7qoq4s7_3uL-MySExQ&s=10",LA 100 AR
+https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a2/Vorterix.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_92.1_VORTERIX__",Vorterix - 92.1 TV - CABA
+https://g5.mc-hor.transport.edge-access.net/a08/ngrp:vorterix_video1-20057_all/vorterix_video1-20057_720p.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/iZNw0LFYjOISz4r620JU8Ocw-b-xqRsOvUkxmYFuBDGTKcMZeUbGNrCetgfcb57ktU53qi2W=s900-c-k-c0x00ffffff-no-rj",Rock And Pop 95,9
+https://playerservices.streamtheworld.com/api/livestream-redirect/ROCKANDPOP_SC
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB75THRtpjepBQ-l3kxTkqzFOFgjQvfulNmtMGbL2UIw&s=10",Mega 98.3
+https://mega.stweb.tv/mega983/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAwE82UwqYKllYfL8bmVAFMMdTt_HalFw58VpzvEK_mg&s=10",Level Rock FM
+https://streaming2.locucionar.com/proxy/levelrock?mp=/stream/1/
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8iyTY2eGvv5n7HNtVbVlaR127sF7OiZTkLyskXERFQw&s=10",Blue FM 100.1
+https://26503.live.streamtheworld.com/BLUE_FM_100_7_SC
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSup0nhgGqaPoyvTjQ6XCHHUwJJ_LdR4TQXi70CLziNog&s=10",Wox 88.3 TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTROSAR_88.3_WOX_______
+#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/NnOL-Z4t71cNG_ZDO97NIE_qX14srxwBEPF_9OS2XpU0NxSJhLCto9rL01ar24bif7LMxv9dzgm-o9b6b53K2mI=s0-br30",Aspen 102,3
+https://27383.live.streamtheworld.com/ASPEN_SC
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYyO6QJxeeQ4JUHWkQMnRNbbLGmUIdj1EFs6IhuM6D0Q&s=10",Shopping Classics FM 96.1
+https://stream.suenas.net/shoppingclassics
+#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/66CoY3Z9F-CCrlsEDct7QWSA2GMdhAWGVkBP7RVQSBkalbdRtv3q3Guby-a2KLzchatp1KJ2_eksAkEpkR6DgA",Radio Disney
+https://23243.live.streamtheworld.com/DISNEY_ARG_BA_SC
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH1aqEBm2SADM83Y_2hdpvEZ_UyRTgdLrsI_ROwmBI_w&s=10",Gamba FM
+https://servidor1.hostradios.com:8132/stream
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvVF2G3E5Y-uf8RxYgjuOXbaIX27OEUxRpPcJ3LoBFAQ&s=10",La Popu 92.3
+https://24503.live.streamtheworld.com/LAPOPU_SC
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf961WyJew6hicq38wxpe1Wcc9VGF7QoHqq60147fSWw&s=10",Suquia FM 96.5
+https://streaming01.shockmedia.com.ar:10945/stream/1/
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFWyMCeO2f9QnCa9XMdkzXono_p7ddrsdeomd2IYX0QA&s=10",Cadena 3
+https://24493.live.streamtheworld.com/RADIO3_SC
