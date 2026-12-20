@@ -262,6 +262,8 @@ http://200.50.155.180:8010/play/TELEHITMUSIC/index.m3u8
 http://200.50.155.180:8010/play/TELEHITPLUS/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmiF9z3m8qIPa9_bXF0M_o_QILajPfXZRN2iHF31NqOA&s=10" group-title="http://190.60.48.150:8000/play/bandamax/index.m3u8",BandaMax
 http://200.50.155.180:8010/play/BANDAMAX/index.m3u8
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/1280px-MTV_2021_%28brand_version%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",MTV
+https://cdnbarinas.tvzamora.com/mtv/index.m3u8
 #EXTINF:-1 group-title="http://181.225.190.242:8000/playlist.m3u" tvg-logo="https://www.imdlatam.com/_next/image?url=%2Fmi-musica-reggaeton-logo.png&w=256&q=75",MiMusica Reggaeton HD
 http://181.225.190.242:8000/play/a02e
 #EXTINF:-1 group-title="http://181.225.190.242:8000/playlist.m3u" tvg-logo="https://www.imdlatam.com/_next/image?url=%2Fmi-musica-romantica-logo.png&w=256&q=75",MiMusica Romantica HD
@@ -294,8 +296,6 @@ http://181.119.215.61:8000/play/a07z/index.m3u8?hls
 https://cloudvideo.servers10.com:8081/8032/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="LENGUAGES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzrhZHQs3vJDuqmrYo0C9nNfCY_aKgM1v8ZX1_QhkVrw&s=10",Supermusica TV
 https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/1280px-MTV_2021_%28brand_version%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",MTV
-https://cdnbarinas.tvzamora.com/mtv/index.m3u8
 #EXTINF:-1 group-title="RAW" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8hqQA-U70jDFSwvDAY0rA5b1khFQ0q23S2mvmoNTgQA&s=10",Urban Mix
 https://cloud.tvomix.com/URBANMIX/index.m3u8
 #EXTINF:-1 group-title="RAW" tvg-logo="https://i.ibb.co/Wpd0gd9v/download.jpg",Cumbia Mix
@@ -470,6 +470,8 @@ http://38.190.100.202:8000/play/a038/index.m3u8
 https://cdnbarinas.tvzamora.com/goldenedge/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdFV_iNTxQUIvAxv8NpZNXxKp3IdUf1JsQ_ESRHd25cw&s=10",Golden EDGE
 http://38.190.100.202:8000/play/a0b2/index.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/doblaje/images/f/f9/Golden_Plus_LA_2020.png/revision/latest?cb=20201219032836&path-prefix=es",Golden Plus HD
+https://cdnbarinas.tvzamora.com/golden_plus/index.m3u8
 #EXTINF:-1 group-title="http://45.186.106.207:8000/playlist.m3u8" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBlOfUugG-fsejMqC6YhUQGxAjl-yQxlkNb_KaZTYn5w&s=10",Golden Premiere
 http://45.186.106.207:8000/play/a06v/index.m3u8
 #EXTINF:-1 group-title="http://45.186.106.207:8000/playlist.m3u8" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBlOfUugG-fsejMqC6YhUQGxAjl-yQxlkNb_KaZTYn5w&s=10",Golden Premiere 2
@@ -520,6 +522,8 @@ http://181.79.87.130:8000/play/a00z/index.m3u8
 http://38.190.100.202:8000/play/a07c/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaodLVqBhA02b9qj1OfcTRbEqfWcG04EiiAKnckDpA6w&s=10",TLC
 http://38.190.100.202:8000/play/a02k/index.m3u8
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/TLC_logo_%282023%29.svg/1280px-TLC_logo_%282023%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",TLC HD
+https://cdnbarinas.tvzamora.com/tlc/index.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.mitvstatic.com/channels/ar_tnt_m.png",TNT HD
 http://38.190.100.202:8000/play/a020/index.m3u8
 #EXTINF:-1 group-title="CH" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrZHH9Ccl5g9aQWYvVXdOk45fkhDXoeiS9cGvWSVNiXOYiEM-4z9c8o8g&s=10",TNT Series HD
@@ -540,11 +544,7 @@ http://38.190.100.202:8000/play/a04p/index.m3u8
 http://38.190.100.202:8000/play/a04r/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWiwJyCnO7Udzdbx88MJ-W3oghLOH7PDxihbhBVmFqNQ&s=10",USA
 http://38.190.100.202:8000/play/a039/index.m3u8
-#EXTINF:-1 group-title="OPC" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD-r1zz_R_5JxT9_K06RAymwed0H8uEcLIzn8HIvV_OQ&s=10",Warner Channel HD
-http://205.235.6.29:8000/play/a0ys/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/doblaje/images/f/f9/Golden_Plus_LA_2020.png/revision/latest?cb=20201219032836&path-prefix=es",Golden Plus HD
-https://cdnbarinas.tvzamora.com/golden_plus/index.m3u8
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/TLC_logo_%282023%29.svg/1280px-TLC_logo_%282023%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",TLC HD
-https://cdnbarinas.tvzamora.com/tlc/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHx9CBJOWEdsspZ7wOl5VPxsxfEakU5MnYzb38Tl0BFA&s=10",USA HD
 https://cdnbarinas.tvzamora.com/usanetwork/index.m3u8
+#EXTINF:-1 group-title="OPC" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD-r1zz_R_5JxT9_K06RAymwed0H8uEcLIzn8HIvV_OQ&s=10",Warner Channel HD
+http://205.235.6.29:8000/play/a0ys/index.m3u8?hls
