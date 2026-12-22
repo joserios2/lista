@@ -306,8 +306,8 @@ http://181.225.190.242:8000/play/a02o?ll
 https://rcntv-rcnmas-1-us.plex.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="OPC http://186.148.182.83:8000/play/a08e/index.m3u8" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP78D6QGSrkSSbIpVhQcbYvV7ksKjofTXYWN4AE7clYA&s=10",City TV
 http://45.70.168.162:8044/play/a00u/index.m3u8
-#EXTINF:-1 group-title="OPC" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSviBmuykEl-vsJuthDoMhsZibJla6pGIrSGQ&s",RTS SD
-http://205.235.6.29:8000/play/a0yi/index.m3u8?hls
+#EXTINF:-1 group-title="OPC http://205.235.6.29:8000/play/a0yi/index.m3u8?hls" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSviBmuykEl-vsJuthDoMhsZibJla6pGIrSGQ&s",RTS SD
+http://181.78.211.244:8000/play/a0cf/index.m3u8
 #EXTINF:-1 group-title="OPC" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpsBHEC9hVh6_EdPqmZQrQ7pWJ59y_4QeXt6ELQfWinA&s=10",Antena 3
 http://181.224.255.210:8001/play/a0rc/index.m3u8?hls
 #EXTINF:-1 group-title="LENGUAGES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr1Df97hCTOD0f3eK3HvRxgVHIiD-_F6T6eqTIE8NnMw&s=10",Clan
@@ -410,10 +410,10 @@ https://d3ng12uij4vzn7.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 http://38.190.100.202:8000/play/a00q/index.m3u8
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/PIFNu8-BOM0gEIZxpGXQBQ-_xS1HiQItHCSd9DuoEACRV2paI3Xwq9DG6dTILCUqKrkZRMmENfgLr4d3zSGa",AMC HD
 http://38.191.84.146:8000/play/a064/index.m3u8
-#EXTINF:-1 tvg-logo="https://rbr.com/wp-content/uploads/amc-logo.jpg",AMC -  CABA TV Cable
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzGoR58_At_-AZ8sME78bs1Ip329pnFG0Prkk3fWHDjaDafbL8GariAA2X&s=10",AMC -  CABA TV Cable
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CAMC_______
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZUY_WLmPjBI09-F2rpV7HGaQIQ_vxAjWdEAcQyc1OLOhswJWIL7cv01Y&s=10" group-title="http://181.224.255.210:8001/play/a0qn/index.m3u8?hls",AMC SERIES
-https://cdnbarinas.tvzamora.com/amcseries/index.m3u8
+http://38.224.48.4:8000/play/a0rw/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1OE7hr0XCFqBNBRvnLTVB1x8VUa5ur0hVIVnFNDors2At_3PfF2hpCRfr&s=10" group-title="CH",AXN HD
 http://181.79.87.130:8000/play/a0az/index.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_k3wuPA0vX5hb5ryXw9j1cJETlTfao8dD12DqRHvbIqwO8=s900-c-k-c0x00ffffff-no-rj",A3 Cine
@@ -518,10 +518,8 @@ http://38.190.100.202:8000/play/a03d/index.m3u8
 http://181.79.87.130:8000/play/a00z/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1AdC0HgnX5xUO3skEJcnAAMp_TwGIk8KxyuZAkiaOSA&s",TCM
 http://38.190.100.202:8000/play/a07c/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaodLVqBhA02b9qj1OfcTRbEqfWcG04EiiAKnckDpA6w&s=10",TLC
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/TLC_logo_%282023%29.svg/1280px-TLC_logo_%282023%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",TLC
 http://38.190.100.202:8000/play/a02k/index.m3u8
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/TLC_logo_%282023%29.svg/1280px-TLC_logo_%282023%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",TLC HD
-https://cdnbarinas.tvzamora.com/tlc/index.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.mitvstatic.com/channels/ar_tnt_m.png",TNT HD
 http://38.190.100.202:8000/play/a020/index.m3u8
 #EXTINF:-1 group-title="CH" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrZHH9Ccl5g9aQWYvVXdOk45fkhDXoeiS9cGvWSVNiXOYiEM-4z9c8o8g&s=10",TNT Series HD
@@ -542,10 +540,8 @@ http://38.190.100.202:8000/play/a04p/index.m3u8
 http://38.190.100.202:8000/play/a04r/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWiwJyCnO7Udzdbx88MJ-W3oghLOH7PDxihbhBVmFqNQ&s=10",USA
 http://38.190.100.202:8000/play/a039/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHx9CBJOWEdsspZ7wOl5VPxsxfEakU5MnYzb38Tl0BFA&s=10",USA HD
-https://cdnbarinas.tvzamora.com/usanetwork/index.m3u8
-#EXTINF:-1 group-title="OPC" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD-r1zz_R_5JxT9_K06RAymwed0H8uEcLIzn8HIvV_OQ&s=10",Warner Channel HD
-http://205.235.6.29:8000/play/a0ys/index.m3u8?hls
+#EXTINF:-1 group-title="OPC http://205.235.6.29:8000/play/a0ys/index.m3u8?hls" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD-r1zz_R_5JxT9_K06RAymwed0H8uEcLIzn8HIvV_OQ&s=10",Warner Channel HD
+http://38.190.100.202:8000/play/a023/index.m3u8
 #EXTINF:-1 group-title="RAW" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxqmYxbkk-89gphLhimk23jn-F7qoq4s7_3uL-MySExQ&s=10",LA 100 AR
 https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a2/Vorterix.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_92.1_VORTERIX__",Vorterix - 92.1 TV - CABA
