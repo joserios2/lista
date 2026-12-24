@@ -194,7 +194,7 @@ https://5eaccbab48461.streamlock.net:1936/8260/8260/chunklist_w110742884.m3u8
 https://5eaccbab48461.streamlock.net:1936/8076/8076/chunklist_w836533169.m3u8
 #EXTINF:-1 group-title="WEB" tvg-logo="https://cdn.technettv.com/channel/36625/logo_256.png",Corazón TV
 https://sistemastr.tropicalmoonmedia.com/live/7FFCFEC3978B68D1A2ED0A38DE96AF76/12.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2lnnFsv00WzKKXoQs6mpRfxK0AnFotdf8x1uvt0NxZQ&s=10",Memorias CLASICC
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2lnnFsv00WzKKXoQs6mpRfxK0AnFotdf8x1uvt0NxZQ&s=10",Memorias CLASSIC
 http://181.225.96.99:8000/play/a020/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2lnnFsv00WzKKXoQs6mpRfxK0AnFotdf8x1uvt0NxZQ&s=10",Memorias CORAZÓN
 http://181.225.96.99:8000/play/a021/index.m3u8
@@ -208,16 +208,14 @@ https://cloud.tvomix.com/FLASHBACKMIX/index.m3u8
 http://181.225.96.99:8000/play/a06f/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/85/Rock_TV.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",Rock TV
 http://45.5.118.152:8000/play/a03h/index.m3u8
-#EXTINF:-1 group-title="SERENO" tvg-logo="https://pbs.twimg.com/profile_images/1760341042254012416/H5OrAHnQ_400x400.jpg",XITE Hits UK
-https://amg01243-xitenetworksint-hitsuk-samsunguk-mvovq.amagi.tv/ts-eu-w1-n2/playlist/amg01243-xitenetworksint-hitsuk-samsunguk/cb563d167a6c679098c83e78d2f162d4a65928d80b6c852a6ab454876da64607d1e3b680fd358b785d9f01de6a1a2f175766ce11c07c18d7a92ffb0a6b6315749b98b27ad998027feb9a5a7c75fb651f54f61015c231002288ef4e50846ef87d5740b9443f0734dcf008ae7251d8d55b887e2d8faadc356d7c0f3dc46779dd1b9978cecb6f34ba7e98c05e1fc07101bedc13ebfc2689e3a57b00974b44db29fecdb5cf8b00f3dbc421f004e34e6912422fcce8f1f4b8660506191d14bdd151d6d9f3cdf4c2d3ee76f8664e59eaf6c8be2ade01c98c2b956939ba4fba5a813e85789528aef34bb3975fbe286514abde526d2ba1aaf5c4ab757b8a6ff5a6e6ca603cb7c2542917873d8362392ecaac9e4cca935cd6912686bf66526a90c015cbcce2d2af9684589923c5dfbbc9681a00337677ec37959363df26ca6be89f43533b6370edcb058ad6a31b5a0562899a57d81f1ac3aaad8acd0b3dc5785b17a857d0550163db272e1bc128ea912863992c68d367dd9a968763f59a4e830254cc8f204dca7b58093e6c2c43/62/848x480_1686360/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmiF9z3m8qIPa9_bXF0M_o_QILajPfXZRN2iHF31NqOA&s=10" group-title="http://190.60.48.150:8000/play/bandamax/index.m3u8",BandaMax
 http://200.50.155.180:8010/play/BANDAMAX/index.m3u8
+#EXTINF:-1 group-title="http://181.225.190.242:8000/playlist.m3u" tvg-logo="https://static.wikia.nocookie.net/rarter/images/d/d7/Sksjksksksjsmsmmsmsm.png/revision/latest/scale-to-width-down/1200?cb=20240430152412",MiMusica Hits HD
+http://181.78.8.199:8000/play/a09u/index.m3u8
 #EXTINF:-1 group-title="http://181.225.190.242:8000/playlist.m3u" tvg-logo="https://www.imdlatam.com/_next/image?url=%2Fmi-musica-reggaeton-logo.png&w=256&q=75",MiMusica Reggaeton HD
-http://181.225.190.242:8000/play/a02e?hls
-#EXTINF:-1 group-title="http://181.225.190.242:8000/playlist.m3u" tvg-logo="https://www.imdlatam.com/_next/image?url=%2Fmi-musica-romantica-logo.png&w=256&q=75",MiMusica Romantica HD
-http://181.225.190.242:8000/play/a02f?hls
+http://181.78.8.199:8000/play/a09r/index.m3u8
 #EXTINF:-1 group-title="http://181.225.190.242:8000/playlist.m3u" tvg-logo="https://www.imdlatam.com/_next/image?url=%2Fmi-musica-salsa-logo.png&w=256&q=75",MiMusica Salsa HD
-http://181.225.190.242:8000/play/a02g?hls
+http://181.78.8.199:8000/play/a09z/index.m3u8
 #EXTINF:-1 group-title="http://181.119.215.61:8000/playlist.m3u?hls" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3osCr_6urBwh4J6-pBrzXPsGpvFXlbq3o8NzEGyMokmspfEdGwiPlh19b&s=10",Claro Musica
 http://181.119.215.61:8000/play/a07z/index.m3u8?hls
 #EXTINF:-1 group-title="RAW" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8hqQA-U70jDFSwvDAY0rA5b1khFQ0q23S2mvmoNTgQA&s=10",Urban Mix
