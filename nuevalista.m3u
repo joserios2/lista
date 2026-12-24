@@ -141,7 +141,9 @@ http://45.188.229.33:8000/play/a1k1?ll
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz6CLXuCuDwpMdP-fVVjAdb83QhMZJbRKFv8dSkE6cPw&s=10" group-title="OPC",TNT Sports Premium HD
 http://190.108.83.69:8000/play/a03i?ll
 #EXTINF:-1 group-title="http://181.225.190.242:8000/playlist.m3u" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6CZBJsmdaG__iBRNhkAAkjTVfg1dDVZ6QGQHL1afHz1jF7BMQG9sQ7KMz&s=10",WinSports HD
-http://181.225.190.242:8000/play/a03r?ll
+http://190.60.44.98:9000/play/a0wm/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ_awLk_UosEKj3lmGm6xuMCCOXI8LRLoBD6aIXAP7Kx52901eQ2XxpobK&s=10",Win Sports+ HD
+http://190.60.44.98:9000/play/a0vo/index.m3u8
 #EXTINF:-1 group-title="http://181.119.215.61:8000/playlist.m3u?hls" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPjuFFCk0E4V3AftCcncbW-t8o0PxJn_cDqPJ5--gAkQ&s=10",Claro Sports 1 HD
 http://38.190.100.202:8000/play/a082/index.m3u8
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/DOWFo0eUL9CjEmWChmXMAKwtBil_-69zKOFBLJuQIPmc0QjyrkfCVwiB2e5G1iMV92SDFDNSfuGLcX4AB0z-Rg",Claro Sports 2 HD
@@ -579,11 +581,11 @@ https://26503.live.streamtheworld.com/BLUE_FM_100_7_SC
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSup0nhgGqaPoyvTjQ6XCHHUwJJ_LdR4TQXi70CLziNog&s=10",Wox 88.3 TV
 https://radiosargentina.com.ar/php/artvDI.php?id=ARSTROSAR_88.3_WOX_______
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/NnOL-Z4t71cNG_ZDO97NIE_qX14srxwBEPF_9OS2XpU0NxSJhLCto9rL01ar24bif7LMxv9dzgm-o9b6b53K2mI=s0-br30",Aspen 102.3
-https://27383.live.streamtheworld.com/ASPEN_SC
+https://27613.live.streamtheworld.com/ASPEN.mp3
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYyO6QJxeeQ4JUHWkQMnRNbbLGmUIdj1EFs6IhuM6D0Q&s=10",Shopping Classics FM 96.1
 https://stream.suenas.net/shoppingclassics
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/66CoY3Z9F-CCrlsEDct7QWSA2GMdhAWGVkBP7RVQSBkalbdRtv3q3Guby-a2KLzchatp1KJ2_eksAkEpkR6DgA",Radio Disney
-https://23243.live.streamtheworld.com/DISNEY_ARG_BA_SC
+https://24413.live.streamtheworld.com/DISNEY_ARG_BA_SC
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH1aqEBm2SADM83Y_2hdpvEZ_UyRTgdLrsI_ROwmBI_w&s=10",Gamba FM
 https://servidor1.hostradios.com:8132/stream
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvVF2G3E5Y-uf8RxYgjuOXbaIX27OEUxRpPcJ3LoBFAQ&s=10",La Popu 92.3
@@ -591,4 +593,4 @@ https://24503.live.streamtheworld.com/LAPOPU_SC
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf961WyJew6hicq38wxpe1Wcc9VGF7QoHqq60147fSWw&s=10",Suquia FM 96.5
 https://streaming01.shockmedia.com.ar:10945/stream/1/
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFWyMCeO2f9QnCa9XMdkzXono_p7ddrsdeomd2IYX0QA&s=10",Cadena 3
-https://24493.live.streamtheworld.com/RADIO3_SC
+https://26563.live.streamtheworld.com/RADIO3.mp3
