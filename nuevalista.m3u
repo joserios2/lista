@@ -260,6 +260,18 @@ https://stmv1.voxtvhd.com.br/chamametv/chamametv/playlist.m3u8
 https://stmvideo6.livecastv.com/radioactivasanjuan/radioactivasanjuan/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQiO75_zhTgFKDIHwh-vNSpNLqiPEah8tDkEBjliy2dg&s=10" group-title="serenotv.",TierraMia TV
 https://stream-gtlc.telecentro.net.ar/hls/tierramiahls/0/playlist.m3u8?uid=e300b67767b6617745c9b67c72f71d56
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzXOtfkl0cosQ1BeV3TgLgHVk_WsDZXfpCOIq2ITlU0w&s",El Gourmet HD
+https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSHyDHFgrH6QQTa2J33Oit8rTNzkA4pj0n5K3n59phFg&s=10",Food Network
+http://190.234.242.218:9000/play/a0f2/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCSyaG-kTS15wloeOqTkTlFFfZEPXd_4o5KIr0o16xpPQL9qmIBqqQ_KY&s=10",Fashion TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CFASHIONTV_
+#EXTINF:-1 group-title="COUNTRIES AR" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaXiIfuygaGTUFtlc0DMpNahzFXkwUOBAUtFfD67w4NQ&s=10",Canal Luz
+https://g4.vxral-hor.transport.edge-access.net/a11/ngrp:canal_luz01-100009_all/Playlist.m3u8
+#EXTINF:-1 group-title="http://190.108.83.69:8000/playlist.m3u" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLyOklY0_HJZOoLnw6InXHfhfOPRFSF1-nlOoyjgZ9MQ&s=10",EWTN
+http://190.108.83.69:8000/play/a02h/index.m3u8
+#EXTINF:-1 group-title="COUNTRIES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZiUn1x2wzzTA4NobT6zJGcO8h1LRpKA2Fvmp4EwF4mA&s=10",Unife TV
+https://cdn.mycloudstream.io/hls/live/broadcast/xundwjvp/index.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/El_Chavo_%28simple_logo%29.svg/3840px-El_Chavo_%28simple_logo%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",El Chavo TV (24/7)
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
 #EXTINF:-1 group-title="http://181.119.215.61:8000/playlist.m3u?hls" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8w84jqCi2nyC9ojDj1msNDXsTZ-70HgrTUv37Y5KkJA&s",Total Animes (24/7)
@@ -294,21 +306,9 @@ http://181.115.239.66:8000/play/a02p/index.m3u8
 http://38.190.100.202:8000/play/a030/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvaah-8hBLOfle0bSAbsMSfscV7AQVn6I9elowzR61_Q&s=10",Tooncast
 http://38.190.100.202:8000/play/a02o/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzXOtfkl0cosQ1BeV3TgLgHVk_WsDZXfpCOIq2ITlU0w&s",El Gourmet HD
-https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSHyDHFgrH6QQTa2J33Oit8rTNzkA4pj0n5K3n59phFg&s=10",Food Network
-http://190.234.242.218:9000/play/a0f2/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCSyaG-kTS15wloeOqTkTlFFfZEPXd_4o5KIr0o16xpPQL9qmIBqqQ_KY&s=10",Fashion TV
-https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CFASHIONTV_
-#EXTINF:-1 group-title="COUNTRIES AR" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaXiIfuygaGTUFtlc0DMpNahzFXkwUOBAUtFfD67w4NQ&s=10",Canal Luz
-https://g4.vxral-hor.transport.edge-access.net/a11/ngrp:canal_luz01-100009_all/Playlist.m3u8
-#EXTINF:-1 group-title="http://190.108.83.69:8000/playlist.m3u" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLyOklY0_HJZOoLnw6InXHfhfOPRFSF1-nlOoyjgZ9MQ&s=10",EWTN
-http://190.108.83.69:8000/play/a02h/index.m3u8
-#EXTINF:-1 group-title="COUNTRIES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZiUn1x2wzzTA4NobT6zJGcO8h1LRpKA2Fvmp4EwF4mA&s=10",Unife TV
-https://cdn.mycloudstream.io/hls/live/broadcast/xundwjvp/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcNOb1UkTllwWh_zG-aBx5Pqm8vpqXGURd15u_yxghTg&s=10" group-title="http://38.190.100.202:8000/play/a01w/index.m3u8",Animal Planet HD
 http://45.228.234.101:9000/play/a0cy/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOhZ4jGObqluzNhwWCZ67KTZdaz7luJcacMfS1bFE3mg&s",Discovery Channel  HD
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOhZ4jGObqluzNhwWCZ67KTZdaz7luJcacMfS1bFE3mg&s",Discovery Channel HD
 http://38.190.100.202:8000/play/a01x/index.m3u8
 #EXTINF:-1 group-title="http://200.115.120.1:8000/playlist.m3u" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzFRfDIa30JQiHibKOdK0BZTnfbJgtqNj5a-kQjL7N5A&s=10",Discovery Family
 http://200.115.120.1:8000/play/ca053/index.m3u8
