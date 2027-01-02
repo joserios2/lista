@@ -40,16 +40,16 @@ https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__36.1LS86AMERIC
 http://181.115.239.66:8000/play/a00k/index.m3u8
 #EXTINF:-1 group-title="RAW" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8d/Isotipo_eltrece_2016.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",El Trece (1080p)
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8d/Isotipo_eltrece_2016.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",El Trece HD
-http://45.188.229.33:8000/play/a1dk/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8d/Isotipo_eltrece_2016.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="http://45.188.229.33:8000/play/a1dk/index.m3u8?hls",El Trece HD
+http://207.191.165.237:8000/play/a04x/index.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.mitvstatic.com/channels/cl_el-trece-internacional_m.png",El Trece Internacional
 http://38.224.48.4:8000/play/a0mf/index.m3u8
 #EXTINF:-1 group-title="RAW" tvg-logo="https://cdn.mitvstatic.com/channels/cl_el-trece-internacional_m.png",El Trece Internacional
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/23.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cc/Telefe_%28nuevo_logo%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",Telefe HD
 http://181.209.37.74:8001/play/a08a/index.m3u8?token=miguel2026
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cc/Telefe_%28nuevo_logo%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",Telefe BsAs
-http://45.188.229.33:8000/play/a1dm/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cc/Telefe_%28nuevo_logo%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="http://45.188.229.33:8000/play/a1dm/index.m3u8?hls",Telefe BsAs
+http://207.191.165.237:8000/play/a04z/index.m3u8
 #EXTINF:-1 group-title="LISTA RAW http://190.108.83.69:8000/play/a08l/index.m3u8" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ed/Telefe_Internacional_%282018%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",Telefe Internacional
 http://45.188.229.33:8000/play/a0w9/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/YJe5RXP1hXnPhELfVACSMRgIX1QKvXQ7mREVQRNCx72HYncSLcDhCVbldnTudMwkfIoGk6PW=s160-c-k-c0x00ffffff-no-rj",Caras TV
@@ -294,8 +294,8 @@ http://186.148.175.138:8000/play/a08e
 http://181.225.96.99:8000/play/a03d/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcW6O7wEsvQ6EROPIclKYsG57FQjabLmB3GFpZYwsPJg&s=10",FMH Kids
 http://181.225.96.99:8000/play/a01w/index.m3u8
-#EXTINF:-1 group-title="WEB" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSykXtRMz0mkkJne1J_oY7gCWz2cxb1Ca596gnHlQHoRw&s=10",Magic Kids
-https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
+#EXTINF:-1 group-title="WEB https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSykXtRMz0mkkJne1J_oY7gCWz2cxb1Ca596gnHlQHoRw&s=10",Magic Kids
+http://201.218.140.30:9000/play/a0f8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2lnnFsv00WzKKXoQs6mpRfxK0AnFotdf8x1uvt0NxZQ&s=10",Memorias TOONS
 http://181.225.96.99:8000/play/a026/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/rarter/images/9/91/NickToons_US_2023_Splat_Variant.webp/revision/latest?cb=20240131024225",Nick HD
@@ -324,6 +324,8 @@ http://38.190.100.202:8000/play/a015/index.m3u8
 http://38.190.100.202:8000/play/a02i/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/doblaje/images/0/0b/Hn_discovery-world-hd_m.png/revision/latest?cb=20200526235551&path-prefix=es",Discovery World HD
 http://38.190.100.202:8000/play/a05w/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.mic.pe/Feel%20Salvaje.png",Feel Salvaje
+http://201.218.140.30:9000/play/a0dk
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQikmgovpWLYYKth6dKVeXPFtEqBGdYLLvCS7y6yCFuHA&s=10",FMH Atlas
 http://181.225.96.99:8000/play/a01u/index.m3u8
 #EXTINF:-1 group-title="LENGUAGES" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIlPc7T7_bUMZaQEJAFT6Eqdqv9S0hGA9nYvkk4QtKhw&s=10",Historia (1080p)
@@ -486,6 +488,8 @@ http://38.190.100.202:8000/play/a04r/index.m3u8
 http://38.190.100.202:8000/play/a039/index.m3u8
 #EXTINF:-1 group-title="OPC http://205.235.6.29:8000/play/a0ys/index.m3u8?hls" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD-r1zz_R_5JxT9_K06RAymwed0H8uEcLIzn8HIvV_OQ&s=10",Warner Channel HD
 http://38.190.100.202:8000/play/a023/index.m3u8
+#EXTINF:-1 tvg-logo="https://nov.vod.immergo.tv/nov/uploaded/0d553227-72ef-48e6-8f95-4917622782a7.png",Novelisima
+http://201.218.140.30:9000/play/a0aq
 #EXTINF:-1 group-title="OPC (OPC2)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm81kyIUDJ7cr5Rk61EQuZg7lFbmRosHPL-8Uu7JK9jA&s",Pasiones HD
 http://45.5.118.152:8000/play/a06d/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCWE0qrhV3LDM5Q43ZDP3OvHuTVsLYiCEasaPeNhDFgg&s=10",RCN Novelas
@@ -512,8 +516,8 @@ https://mdstrm.com/live-stream-playlist/5f2d9d6ff17144074bd8a284.m3u8
 http://45.171.108.253:8888/PANAMERICANA/index.m3u8
 #EXTINF:-1 group-title="LENGUAGES" tvg-logo="https://play-lh.googleusercontent.com/i375ObM7_bQFUxlPGWPux9NO_OOWA6JVvfECkT2Ed-I72kTKWf3FkCjH60XPVGLsMI1YY6T5isCJcG89xGwc",Telemax (Mexico)
 https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
-#EXTINF:-1 group-title="OPC http://181.225.190.242:8000/play/a00p?ll" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/CaracolTV2025.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",Caracol HD
-http://181.79.87.130:8000/play/a0f0/index.m3u8
+#EXTINF:-1 group-title="OPC http://181.79.87.130:8000/play/a0f0/index.m3u8     http://181.225.190.242:8000/play/a00p?ll" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/CaracolTV2025.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",Caracol HD
+http://201.218.140.30:9000/play/a037
 #EXTINF:-1 group-title="OPC" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp5ijkR8CK2VXrMo1jVv3u_EIp0RaShsPVsFqyZWjTHg&s=10",Caracol2 HD
 http://152.231.29.139:8000/play/a0jz?ll
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbl1RoL8rMX0CtvLYc1hMtTBPaHHYKR1LQiAv8T4Qijw&s=10",Telemundo Internacional
